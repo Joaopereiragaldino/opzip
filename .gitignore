@@ -1,0 +1,18 @@
+# Compiled binaries & object files
+*.o
+*.out
+*.exe
+opzip
+opzip_global
+opzip_tsan
+ounzip
+
+# Compressed test outputs
+*.oz
+teste_restaurado.txt
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
